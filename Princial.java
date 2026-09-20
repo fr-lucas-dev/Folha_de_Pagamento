@@ -1,5 +1,7 @@
+import java.util.Scanner;
 public class Princial {
     public static void main(String[] args){
+        // terminal de exibição
         System.out.println("----------lista de pagamentos----------");
         System.out.println("[1] Cadastrar Colaborador Padrão");
         System.out.println("[2] Cadastrar Colaborador Comissionado");
@@ -8,6 +10,9 @@ public class Princial {
         System.out.println("[5] Exibir Resumo da Folha");
         System.out.println("[0] Sair do Programa");
 
+        //terminal de interação
+        Scanner terminal = new Scanner(System.in);
+        int teclado = terminal.nextInt();
         
     }     
 }
