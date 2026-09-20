@@ -1,17 +1,17 @@
-public class Colaborador {
+public class Colaborador{
     private int matricula;
     private String nome;
     private double salarioBase;
 
     // construtor
-    public Colaborador(int matricula, String nome) {
+    public Colaborador(int matricula, String nome){
         this.matricula = matricula;
         this.nome = nome;
         this.salarioBase = 2000;
     }
 
     //metodo para calcular o salario
-    public double CalcularSalarioFinal() {
+    public double CalcularSalarioFinal(){
         return this.salarioBase;
     }
 
@@ -19,18 +19,18 @@ public class Colaborador {
     public String getNome(){
         return nome;
     }
-    public void setNome(String nome) {
+    public void setNome(String nome){
         this.nome = nome;
     }
-    public int getMatricula() {
+    public int getMatricula(){
         return matricula;
     }
-    public void setMatrucula(int matricula) {
+    public void setMatrucula(int matricula){
         this.matricula = matricula;
     }
     
     // exibe os dados
-    public void exibirDados() {
+    public void exibirDados(){
         System.out.println("---------Dados do Colaborador----------");
         System.out.println("matricula: " + this.matricula);
         System.out.println("nome: " + this.nome);
@@ -38,7 +38,4 @@ public class Colaborador {
         System.out.println("salario base: " + CalcularSalarioFinal());
         System.out.println("---------------------------------------");
     }
-    
-    
-
 }     
