@@ -9,10 +9,13 @@ public class Princial {
         System.out.println("[4] Gerar Folha de Pagamento");
         System.out.println("[5] Exibir Resumo da Folha");
         System.out.println("[0] Sair do Programa");
+        System.out.println("---------------------------------------");
 
         //terminal de interação
         Scanner terminal = new Scanner(System.in);
+        System.out.print("digite o valor do comando: ");
         int teclado = terminal.nextInt();
+        System.out.println("valor escolhifo foi: " + teclado);
         
     }     
 }
