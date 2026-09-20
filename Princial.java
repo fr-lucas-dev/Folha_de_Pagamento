@@ -16,6 +16,7 @@ public class Princial {
         System.out.print("digite o valor do comando: ");
         int teclado = terminal.nextInt();
         System.out.println("valor escolhifo foi: " + teclado);
+        terminal.close();
         
     }     
 }
