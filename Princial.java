@@ -1,4 +1,13 @@
 public class Princial {
     public static void main(String[] args){
+        System.out.println("----------lista de pagamentos----------");
+        System.out.println("[1] Cadastrar Colaborador Padrão");
+        System.out.println("[2] Cadastrar Colaborador Comissionado");
+        System.out.println("[3] Cadastrar Colaborador Produção");
+        System.out.println("[4] Gerar Folha de Pagamento");
+        System.out.println("[5] Exibir Resumo da Folha");
+        System.out.println("[0] Sair do Programa");
+
+        
     }     
 }
