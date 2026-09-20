@@ -25,14 +25,18 @@ public class Princial {
 
                 if (teclado >= 0 && teclado <= 5) {
                     entradaValida = true;
-                } else {
+                } 
+                else {
                     System.out.print("entrada invalida! tente apenas numeros: ");
                 }
-            } else {
+            } 
+            else {
                 System.out.print("entrada invalida! tente apenas numeros: ");
                 terminal.next();
             }
         }
-        terminal.close();  
+        terminal.close();
+
+        
     }     
 }
