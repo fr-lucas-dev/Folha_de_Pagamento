@@ -16,20 +16,21 @@ public class Princial {
         int teclado = 0;
         boolean entradaValida = false;
 
-        System.out.print("digite o valor do comando: ");
-        
+        System.out.println("digite o valor do comando: ");
+
         while (!entradaValida) {
             try{
+                System.out.print("entrada: ");
                 teclado = terminal.nextInt();
                 if(teclado >= 0 && teclado <= 5 ){
                     entradaValida = true;
                 }   
                 else{ 
-                    System.out.print("entrada invalida! tente apenas numeros: ");
+                    System.out.println("entrada invalida! tente apenas números entre 0 e 5: ");
                 }
             } 
             catch (Exception e) {
-                System.out.print("entrada invalida! tente apenas numeros: ");
+                System.out.println("entrada invalida! tente apenas números entre 0 e 5: ");
                 terminal.nextLine();
             }   
         }
