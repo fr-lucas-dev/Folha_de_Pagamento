@@ -13,30 +13,27 @@ public class Princial {
 
         //terminal de interação
         Scanner terminal = new Scanner(System.in);
-        
         int teclado = 0;
         boolean entradaValida = false;
 
+        System.out.print("digite o valor do comando: ");
+        
         while (!entradaValida) {
-            System.out.print("digite o valor do comando: ");
-
-            if (terminal.hasNextInt()) {
+            try{
                 teclado = terminal.nextInt();
-
-                if (teclado >= 0 && teclado <= 5) {
+                if(teclado >= 0 && teclado <= 5 ){
                     entradaValida = true;
-                } 
-                else {
+                }   
+                else{ 
                     System.out.print("entrada invalida! tente apenas numeros: ");
                 }
             } 
-            else {
+            catch (Exception e) {
                 System.out.print("entrada invalida! tente apenas numeros: ");
-                terminal.next();
-            }
+                terminal.nextLine();
+            }   
         }
+        System.out.println("entrada valida: " + teclado);
         terminal.close();
-
-        
-    }     
+    }
 }
