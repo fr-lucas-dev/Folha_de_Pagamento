@@ -3,6 +3,10 @@ public class Colaborador{
     private String nome;
     private double salarioBase;
 
+    // construtor 
+    public Colaborador() {
+    }
+
     // construtor
     public Colaborador(int matricula, String nome){
         this.matricula = matricula;
