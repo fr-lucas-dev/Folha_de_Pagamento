@@ -1,3 +1,4 @@
+import java.util.Scanner;
 public class Colaborador{
     private int matricula;
     private String nome;
@@ -32,7 +33,18 @@ public class Colaborador{
     public void setMatricula(int matricula){
         this.matricula = matricula;
     }
-    
+
+    //cadastro global de nome e matricula
+    public void exibirTerminal(Scanner Scan) {
+        System.out.println("----cadastro do colaborador padrão----");
+        System.out.print("cadastre o numero da matricula: ");
+        this.setMatricula(Scan.nextInt());
+        Scan.nextLine();
+        System.out.print("cadastre o nome: ");
+        this.setNome(Scan.nextLine());
+        System.out.println("---------------------------------------");
+    }
+
     // exibe os dados
     public void exibirDados(){
         System.out.println("---------Dados do Colaborador----------");
