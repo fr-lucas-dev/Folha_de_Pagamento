@@ -2,7 +2,7 @@ import java.util.Scanner;
 public class Colaborador{
     private int matricula;
     private String nome;
-    private double salarioBase;
+    private double salarioBase = 2000;
 
     // construtor 
     public Colaborador() {
@@ -12,7 +12,6 @@ public class Colaborador{
     public Colaborador(int matricula, String nome){
         this.matricula = matricula;
         this.nome = nome;
-        this.salarioBase = 2000;
     }
 
     //metodo para calcular o salario
@@ -68,8 +67,8 @@ public class Colaborador{
         System.out.println("---------Dados do Colaborador----------");
         System.out.println("matricula: " + this.matricula);
         System.out.println("nome: " + this.nome);
-        System.out.println("salario base: " + this.salarioBase);
-        System.out.println("salario base: " + CalcularSalarioFinal());
+        System.out.printf("salario base: R$ %.2f%n", this.salarioBase);
+        System.out.printf("salario final: R$ %.2f%n", CalcularSalarioFinal());
         System.out.println("---------------------------------------");
     }
 }     
