@@ -34,6 +34,7 @@ public class Princial {
                 terminal.nextLine();
             }   
         }
+        System.out.println("programa encerrado!");
         terminal.close();
     }
 }
