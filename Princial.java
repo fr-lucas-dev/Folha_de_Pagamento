@@ -34,7 +34,19 @@ public class Princial {
                 terminal.nextLine();
             }   
         }
-        System.out.println("programa encerrado!");
+        
+        // processar a escolha do tipo de colaborador
+        String tipoColaborador;
+        switch (teclado) {
+            case 1:
+                tipoColaborador = "Padrão";
+                break;
+            case 2:
+                tipoColaborador = "Comissionado";
+                break;
+            case 3:
+                tipoColaborador = "produção";
+        }
         terminal.close();
     }
 }
