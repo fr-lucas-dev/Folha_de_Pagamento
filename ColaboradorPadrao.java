@@ -4,9 +4,8 @@ public class ColaboradorPadrao extends Colaborador {
 
     }
     public void ColaboradorP(Scanner Scan) {
-       Colaborador colabp = new Colaborador();
-            colabp.exibirTerminal(Scan);
-            colabp.exibirDados(); 
+            this.exibirTerminal(Scan);
+            this.exibirDados(); 
     }
 }
 
