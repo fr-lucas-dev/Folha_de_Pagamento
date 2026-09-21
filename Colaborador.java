@@ -36,13 +36,31 @@ public class Colaborador{
 
     //cadastro global de nome e matricula
     public void exibirTerminal(Scanner Scan) {
-        System.out.println("----cadastro do colaborador padrão----");
-        System.out.print("cadastre o numero da matricula: ");
-        this.setMatricula(Scan.nextInt());
-        Scan.nextLine();
-        System.out.print("cadastre o nome: ");
-        this.setNome(Scan.nextLine());
-        System.out.println("---------------------------------------");
+    System.out.println("----cadastro do colaborador padrão----");
+    int matriculaInput = 0;
+    boolean entradaValida = false;
+
+    while (!entradaValida) {
+        try {
+            System.out.print("cadastre o numero da matricula: ");
+            matriculaInput = Scan.nextInt();
+
+            if (matriculaInput >= 0) {
+                entradaValida = true;
+            } else {
+                System.out.println("Entrada inválida! A matrícula não pode ser um número negativo.");
+            }
+        } 
+        catch (Exception e) {
+            System.out.println("Entrada inválida! Digite apenas números inteiros.");
+            Scan.nextLine();
+        }
+    }
+    this.setMatricula(matriculaInput);
+    Scan.nextLine();
+    System.out.print("cadastre o nome: ");
+    this.setNome(Scan.nextLine());
+    System.out.println("---------------------------------------");
     }
 
     // exibe os dados
