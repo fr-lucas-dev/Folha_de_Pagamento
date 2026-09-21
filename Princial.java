@@ -34,7 +34,6 @@ public class Princial {
                 terminal.nextLine();
             }   
         }
-        System.out.println("entrada valida: " + teclado);
         terminal.close();
     }
 }
