@@ -15,8 +15,11 @@ public class Colaborador{
     }
 
     //metodo para calcular o salario
-    public double CalcularSalarioFinal(){
+    public double CalcularSalarioFinal() {
         return this.salarioBase;
+    }
+    public void setSalarioBase(double salarioBase) {
+        this.salarioBase = salarioBase;
     }
 
     // getters e setters
@@ -35,7 +38,7 @@ public class Colaborador{
 
     //cadastro global de nome e matricula
     public void exibirTerminal(Scanner Scan) {
-    System.out.println("----cadastro do colaborador padrão----");
+    System.out.println("--------cadastro do colaborador--------");
     int matriculaInput = 0;
     boolean entradaValida = false;
 
@@ -62,7 +65,7 @@ public class Colaborador{
     System.out.println("---------------------------------------");
     }
 
-    // exibe os dados
+    // exibe os dados provisorio
     public void exibirDados(){
         System.out.println("---------Dados do Colaborador----------");
         System.out.println("matricula: " + this.matricula);
