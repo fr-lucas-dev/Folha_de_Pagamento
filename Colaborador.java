@@ -29,7 +29,7 @@ public class Colaborador{
     public int getMatricula(){
         return matricula;
     }
-    public void setMatrucula(int matricula){
+    public void setMatricula(int matricula){
         this.matricula = matricula;
     }
     
