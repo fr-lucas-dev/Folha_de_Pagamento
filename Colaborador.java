@@ -3,39 +3,13 @@ public class Colaborador{
     private int matricula;
     private String nome;
     private double salarioBase = 2000;
-    private String Tipo;
-
-    // construtor 
-    public Colaborador() {
-    }
-
-    // construtor
-    public Colaborador(int matricula, String nome){
-        this.matricula = matricula;
-        this.nome = nome;
-    }
+    private String tipo;
+    private int valorTipo;
 
     //metodo para calcular o salario
     public double CalcularSalarioFinal() {
         return this.salarioBase;
     }
-    public void setSalarioBase(double salarioBase) {
-        this.salarioBase = salarioBase;
-    }
-
-    // getters e setters
-    public String getNome(){
-        return nome;
-    }
-    public void setNome(String nome){
-        this.nome = nome;
-    }
-    public int getMatricula(){
-        return matricula;
-    }
-    public void setMatricula(int matricula){
-        this.matricula = matricula;
-    }   
 
     //cadastro global de nome e matricula
     public void exibirTerminal(Scanner Scan) {
@@ -66,19 +40,47 @@ public class Colaborador{
     System.out.println("---------------------------------------");
     }
 
-    //tipo do colaborador
-    public void tipoColaborador(String tipoEscolhido) {
-        this.Tipo = tipoEscolhido;
-    }
-
     // exibe os dados provisorio
     public void exibirDados(){
         System.out.println("---------Dados do Colaborador----------");
-        System.out.println("tipo: " + this.Tipo);
+        System.out.println("tipo: " + this.tipo);
         System.out.println("matricula: " + this.matricula);
         System.out.println("nome: " + this.nome);
         System.out.printf("salario base: R$ %.2f%n", this.salarioBase);
         System.out.printf("salario final: R$ %.2f%n", CalcularSalarioFinal());
         System.out.println("---------------------------------------");
     }
-}     
+
+    // getters e setters
+    public void setSalarioBase(double salarioBase) {
+        this.salarioBase = salarioBase;
+    }
+    public String getNome(){
+        return nome;
+    }
+    public void setNome(String nome){
+        this.nome = nome;
+    }
+    public int getMatricula(){
+        return matricula;
+    }
+    public void setMatricula(int matricula){
+        this.matricula = matricula;
+    }  
+    public int getvalorTipo() {
+        return valorTipo;
+    }
+    public void setvalorTipo(int valorTipo) {
+        switch (valorTipo) {
+            case 1:
+                this.tipo = "padrão";
+                break;
+            case 2:
+                this.tipo = "Comissionado";
+                break;
+            case 3:
+                this.tipo = "Produção";
+                break;
+        }
+    }  
+}
