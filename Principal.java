@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Princial {
+public class Principal {
     public static void main(String[] args){
         // terminal de exibição
         System.out.println("----------lista de pagamentos----------");
