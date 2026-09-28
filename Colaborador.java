@@ -8,7 +8,7 @@ public class Colaborador{
     private int valorTipo;
 
     //metodo para calcular o salario
-    public double CalcularSalarioFinal() {
+    public double calcularSalarioFinal() {
         return this.salarioBase;
     }
 
@@ -47,14 +47,11 @@ public class Colaborador{
         System.out.println("tipo: " + this.tipo);
         System.out.println("matricula: " + this.matricula);
         System.out.println("nome: " + this.nome);
-        System.out.printf("salario base: R$ %.2f%n", this.salarioBase);
-        System.out.printf("salario final: R$ %.2f%n", CalcularSalarioFinal());
-        System.out.println("---------------------------------------");
     }
 
     // getters e setters
-    public void setSalarioBase(double salarioBase) {
-        this.salarioBase = salarioBase;
+    public double getSalarioBase() {
+        return salarioBase;
     }
     public String getNome(){
         return nome;
