@@ -1,5 +1,6 @@
 import java.util.Scanner;
 public class Colaborador{
+    Scanner Scan = new Scanner(System.in);
     private int matricula;
     private String nome;
     private double salarioBase = 2000;
@@ -11,8 +12,8 @@ public class Colaborador{
         return this.salarioBase;
     }
 
-    //cadastro global de nome e matricula
-    public void exibirTerminal(Scanner Scan) {
+    //cadastro global de nome e matricula com validação
+    public void exibirTerminal() {
     System.out.println("--------cadastro do colaborador--------");
     int matriculaInput = 0;
     boolean entradaValida = false;
