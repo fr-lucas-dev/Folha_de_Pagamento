@@ -34,19 +34,33 @@ public class Princial {
                 terminal.nextLine();
             }   
         }
-        
-        // processar a escolha do tipo de colaborador
-        String tipoColaborador;
+
+        // chamar o colaboradores
+        ColaboradorPadrao colabp = new ColaboradorPadrao();
+   
+        // pocessamento de escolha do terminal interativo
         switch (teclado) {
             case 1:
-                tipoColaborador = "Padrão";
+                colabp.ColaboradorP();
+                
                 break;
             case 2:
-                tipoColaborador = "Comissionado";
+
                 break;
             case 3:
-                tipoColaborador = "produção";
-        }
+
+                break;
+            case 4:
+
+                break;
+            case 5:
+
+                break;
+            case 0:
+                break;
+            }
+
+        System.out.println("programa encerrado");
         terminal.close();
     }
 }

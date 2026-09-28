@@ -1,11 +1,12 @@
-import java.util.Scanner;
 public class ColaboradorPadrao extends Colaborador {
-    public ColaboradorPadrao(){
 
+    ColaboradorPadrao() {
+        super.setvalorTipo(1);
     }
-    public void ColaboradorP(Scanner Scan) {
-            this.exibirTerminal(Scan);
-            this.exibirDados(); 
+
+    public void ColaboradorP() {
+            super.exibirTerminal();
+            super.exibirDados(); 
     }
 }
 
