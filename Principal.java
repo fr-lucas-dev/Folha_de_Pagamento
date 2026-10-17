@@ -48,7 +48,13 @@ public class Principal {
                 colabc.colabboradorc();
                 break;
             case 3:
-
+                ColaboradorProducao producao = new ColaboradorProducao();
+                producao.exibirTerminal();
+                System.out.print("digite a quantidade de peças vendidas: ");
+                producao.setQuantidadePecas(terminal.nextInt());
+                System.out.print("digite o valor de cada peça vendida: ");
+                producao.setValorPorPeca(terminal.nextDouble());
+                producao.exibirDados();
                 break;
             case 4:
 
