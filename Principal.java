@@ -34,9 +34,6 @@ public class Principal {
                 terminal.nextLine();
             }   
         }
-
-        // chamar o colaboradores
-        ColaboradorComissionado colabc = new ColaboradorComissionado();
    
         // pocessamento de escolha do terminal interativo
         switch (teclado) {
@@ -46,7 +43,14 @@ public class Principal {
                 padrao.exibirDados();
                 break;
             case 2:
-                colabc.colabboradorc();
+                ColaboradorComissionado comissionado = new ColaboradorComissionado();
+                comissionado.exibirTerminal();
+                System.out.print("digite a quantidade de vendas: ");
+                comissionado.setvalordeVendas(terminal.nextInt());
+                System.out.print("digite o percentual de comissão: ");
+                comissionado.setpercentualComissao(terminal.nextInt());
+                comissionado.calcularSalarioFinal();
+                comissionado.exibirDados();
                 break;
             case 3:
                 ColaboradorProducao producao = new ColaboradorProducao();
