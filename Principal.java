@@ -17,7 +17,7 @@ public class Principal {
 
         System.out.println("digite o valor do comando: ");
         System.out.print("entrada: ");
-        teclado = terminal.nextInt();
+        teclado = Validador.lerInteiroFinito(terminal, 0, 5);
    
         // pocessamento de escolha do terminal interativo
         switch (teclado) {
@@ -30,9 +30,9 @@ public class Principal {
                 ColaboradorComissionado comissionado = new ColaboradorComissionado();
                 comissionado.exibirTerminal(terminal);
                 System.out.print("digite a quantidade de vendas: ");
-                comissionado.setvalordeVendas(terminal.nextInt());
+                comissionado.setvalordeVendas(Validador.lerInteiro(terminal));
                 System.out.print("digite o percentual de comissão: ");
-                comissionado.setpercentualComissao(terminal.nextInt());
+                comissionado.setpercentualComissao(Validador.lerInteiro(terminal));
                 comissionado.calcularSalarioFinal();
                 comissionado.exibirDados();
                 break;
@@ -40,9 +40,9 @@ public class Principal {
                 ColaboradorProducao producao = new ColaboradorProducao();
                 producao.exibirTerminal(terminal);
                 System.out.print("digite a quantidade de peças vendidas: ");
-                producao.setQuantidadePecas(terminal.nextInt());
+                producao.setQuantidadePecas(Validador.lerInteiro(terminal));
                 System.out.print("digite o valor de cada peça vendida: ");
-                producao.setValorPorPeca(terminal.nextDouble());
+                producao.setValorPorPeca(Validador.lerdecimal(terminal));
                 producao.exibirDados();
                 break;
             case 4:
