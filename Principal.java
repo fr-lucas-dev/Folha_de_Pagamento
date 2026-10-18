@@ -42,7 +42,7 @@ public class Principal {
                 System.out.print("digite a quantidade de peças vendidas: ");
                 producao.setQuantidadePecas(Validador.lerInteiro(terminal));
                 System.out.print("digite o valor de cada peça vendida: ");
-                producao.setValorPorPeca(Validador.lerdecimal(terminal));
+                producao.setValorPorPeca(Validador.lerDecimal(terminal));
                 producao.exibirDados();
                 break;
             case 4:

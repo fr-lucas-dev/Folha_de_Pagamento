@@ -20,7 +20,6 @@ public class Validador {
                 }
                 else {
                     System.out.print("apenas números positivos são validos: ");
-                    continue;
                 }                         
             }
             catch (NumberFormatException e) {
@@ -39,7 +38,7 @@ public class Validador {
             String entrada = Scan.nextLine();
 
             if (entrada.trim().isEmpty()) {
-                System.out.print("digite um número de 0 a 5 no campo: ");
+                System.out.printf("digite um número de %s a %s no campo: ", inicio, fim);
                 continue;
             }
 
@@ -51,22 +50,21 @@ public class Validador {
                     }
                     else {
                         System.out.print("apenas números positivos são validos: ");
-                        continue;
                     }
                 }
                 else {
-                    System.out.print("digite apenas números de 0 a 5: ");
+                    System.out.printf("digite um número de %s a %s no campo: ", inicio, fim);
                 }
             }
             catch (NumberFormatException e) {
-                System.out.print("digite apenas números de 0 a 5: ");
+                System.out.printf("digite um número de %s a %s no campo: ", inicio, fim);
             }
         }
         return valor;
     }
 
     // validador de número decimal positivo, validando entrada vazia
-    public static double lerdecimal(Scanner Scan) {
+    public static double lerDecimal(Scanner Scan) {
         boolean valido = false;
         double valor = 0;
 
@@ -85,7 +83,6 @@ public class Validador {
                 }
                 else {
                     System.out.print("apenas números positivos são validos: ");
-                    continue;
                 }   
             } 
             catch (NumberFormatException e) {
