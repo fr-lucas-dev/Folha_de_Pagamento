@@ -36,13 +36,14 @@ public class Principal {
         }
 
         // chamar o colaboradores
-        ColaboradorPadrao colabp = new ColaboradorPadrao();
         ColaboradorComissionado colabc = new ColaboradorComissionado();
    
         // pocessamento de escolha do terminal interativo
         switch (teclado) {
             case 1:
-                colabp.ColaboradorP();
+                ColaboradorPadrao padrao = new ColaboradorPadrao();
+                padrao.exibirTerminal();
+                padrao.exibirDados();
                 break;
             case 2:
                 colabc.colabboradorc();
