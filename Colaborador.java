@@ -16,10 +16,10 @@ public class Colaborador{
         System.out.println();
         System.out.println("--------cadastro do colaborador--------");
         System.out.print("cadastre o numero da matricula: ");
-        this.setMatricula(terminal.nextInt());
+        this.setMatricula(Validador.lerInteiro(terminal));
         terminal.nextLine();
         System.out.print("cadastre o nome: ");
-        this.setNome(terminal.nextLine());
+        this.setNome(Validador.lerTexto(terminal));
     }
 
     // exibe os dados provisorio
