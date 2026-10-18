@@ -14,37 +14,21 @@ public class Principal {
         //terminal de interação
         Scanner terminal = new Scanner(System.in);
         int teclado = 0;
-        boolean entradaValida = false;
 
         System.out.println("digite o valor do comando: ");
-
-        while (!entradaValida) {
-            try{
-                System.out.print("entrada: ");
-                teclado = terminal.nextInt();
-                if(teclado >= 0 && teclado <= 5 ){
-                    entradaValida = true;
-                }   
-                else{ 
-                    System.out.println("entrada invalida! tente apenas números entre 0 e 5: ");
-                }
-            } 
-            catch (Exception e) {
-                System.out.println("entrada invalida! tente apenas números entre 0 e 5: ");
-                terminal.nextLine();
-            }   
-        }
+        System.out.print("entrada: ");
+        teclado = terminal.nextInt();
    
         // pocessamento de escolha do terminal interativo
         switch (teclado) {
             case 1:
                 ColaboradorPadrao padrao = new ColaboradorPadrao();
-                padrao.exibirTerminal();
+                padrao.exibirTerminal(terminal);
                 padrao.exibirDados();
                 break;
             case 2:
                 ColaboradorComissionado comissionado = new ColaboradorComissionado();
-                comissionado.exibirTerminal();
+                comissionado.exibirTerminal(terminal);
                 System.out.print("digite a quantidade de vendas: ");
                 comissionado.setvalordeVendas(terminal.nextInt());
                 System.out.print("digite o percentual de comissão: ");
@@ -54,7 +38,7 @@ public class Principal {
                 break;
             case 3:
                 ColaboradorProducao producao = new ColaboradorProducao();
-                producao.exibirTerminal();
+                producao.exibirTerminal(terminal);
                 System.out.print("digite a quantidade de peças vendidas: ");
                 producao.setQuantidadePecas(terminal.nextInt());
                 System.out.print("digite o valor de cada peça vendida: ");

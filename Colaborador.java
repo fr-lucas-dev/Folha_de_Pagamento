@@ -1,6 +1,5 @@
 import java.util.Scanner;
 public class Colaborador{
-    Scanner Scan = new Scanner(System.in);
     private int matricula;
     private String nome;
     private double salarioBase = 2000;
@@ -12,33 +11,15 @@ public class Colaborador{
         return this.salarioBase;
     }
 
-    //cadastro global de nome e matricula com validação
-    public void exibirTerminal() {
-    System.out.println();
-    System.out.println("--------cadastro do colaborador--------");
-    int matriculaInput = 0;
-    boolean entradaValida = false;
-
-    while (!entradaValida) {
-        try {
-            System.out.print("cadastre o numero da matricula: ");
-            matriculaInput = Scan.nextInt();
-
-            if (matriculaInput >= 0) {
-                entradaValida = true;
-            } else {
-                System.out.println("Entrada inválida! A matrícula não pode ser um número negativo.");
-            }
-        } 
-        catch (Exception e) {
-            System.out.println("Entrada inválida! Digite apenas números inteiros.");
-            Scan.nextLine();
-        }
-    }
-    this.setMatricula(matriculaInput);
-    Scan.nextLine();
-    System.out.print("cadastre o nome: ");
-    this.setNome(Scan.nextLine());
+    //cadastro global de nome e matricula
+    public void exibirTerminal(Scanner terminal) {
+        System.out.println();
+        System.out.println("--------cadastro do colaborador--------");
+        System.out.print("cadastre o numero da matricula: ");
+        this.setMatricula(terminal.nextInt());
+        terminal.nextLine();
+        System.out.print("cadastre o nome: ");
+        this.setNome(terminal.nextLine());
     }
 
     // exibe os dados provisorio
