@@ -14,6 +14,7 @@ public class Colaborador{
 
     //cadastro global de nome e matricula com validação
     public void exibirTerminal() {
+    System.out.println();
     System.out.println("--------cadastro do colaborador--------");
     int matriculaInput = 0;
     boolean entradaValida = false;
@@ -38,15 +39,17 @@ public class Colaborador{
     Scan.nextLine();
     System.out.print("cadastre o nome: ");
     this.setNome(Scan.nextLine());
-    System.out.println("---------------------------------------");
     }
 
     // exibe os dados provisorio
     public void exibirDados(){
+        System.out.println();
         System.out.println("---------Dados do Colaborador----------");
+        setValorTipo(valorTipo);
         System.out.println("tipo: " + this.tipo);
-        System.out.println("matricula: " + this.matricula);
-        System.out.println("nome: " + this.nome);
+        System.out.println("matricula: " + getMatricula());
+        System.out.println("nome: " + getNome());
+        System.out.printf("salario base: R$ %.2f%n", getSalarioBase());
     }
 
     // getters e setters
@@ -68,7 +71,7 @@ public class Colaborador{
     public int getvalorTipo() {
         return valorTipo;
     }
-    public void setvalorTipo(int valorTipo) {
+    public void setValorTipo(int valorTipo) {
         switch (valorTipo) {
             case 1:
                 this.tipo = "padrão";
