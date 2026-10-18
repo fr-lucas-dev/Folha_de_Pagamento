@@ -1,6 +1,4 @@
-import java.util.Scanner;
 public class ColaboradorComissionado extends Colaborador{
-    Scanner Scan = new Scanner(System.in);
     private double valordeVendas;
     private int percentualComissao;
 
