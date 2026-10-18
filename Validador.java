@@ -1,7 +1,6 @@
-import java.util.InputMismatchException;
 import java.util.Scanner;
 public class Validador {
-    //validador de número inteiro validando entrada vazia
+    //validador de número inteiro positivos, validando entrada vazia
     public static int lerInteiro(Scanner Scan) {
         boolean valido = false;
         int valor = 0;
@@ -16,7 +15,13 @@ public class Validador {
 
             try {
                 valor = Integer.parseInt(entrada.trim());
-                valido = true;                        
+                if (valor >= 0) {
+                    valido = true; 
+                }
+                else {
+                    System.out.print("apenas números positivos são validos: ");
+                    continue;
+                }                         
             }
             catch (NumberFormatException e) {
                 System.out.print("digite apenas números: ");
@@ -25,7 +30,7 @@ public class Validador {
         return valor;        
     }
 
-    // validador de numero interio com inicio e fim validando entrada vazia
+    // validador de numero interio positivo, com inicio e fim validando entrada vazia
     public static int lerInteiroFinito(Scanner Scan, int inicio, int fim) {
         boolean valido = false;
         int valor = 0;
@@ -41,7 +46,13 @@ public class Validador {
             try {
                 valor = Integer.parseInt(entrada.trim());
                 if (valor >= inicio && valor <= fim) {
-                    valido = true;
+                    if (valor >= 0) {
+                        valido = true;
+                    }
+                    else {
+                        System.out.print("apenas números positivos são validos: ");
+                        continue;
+                    }
                 }
                 else {
                     System.out.print("digite apenas números de 0 a 5: ");
@@ -54,7 +65,7 @@ public class Validador {
         return valor;
     }
 
-    // validador de número decimal validando entrada vazia
+    // validador de número decimal positivo, validando entrada vazia
     public static double lerdecimal(Scanner Scan) {
         boolean valido = false;
         double valor = 0;
@@ -63,15 +74,21 @@ public class Validador {
             String entrada = Scan.nextLine();
 
             if (entrada.trim().isEmpty()) {
-                System.out.println("digite um número no campo: ");
+                System.out.print("digite um número no campo: ");
                 continue;
             }
 
             try {
-                Scan.nextDouble();
-                valido = true;
+                valor = Double.parseDouble(entrada.trim());
+                if (valor >= 0) {
+                    valido = true;
+                }
+                else {
+                    System.out.print("apenas números positivos são validos: ");
+                    continue;
+                }   
             } 
-            catch (InputMismatchException e) {
+            catch (NumberFormatException e) {
                 System.out.print("digite apenas números: ");
             }
         }
