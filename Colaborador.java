@@ -63,5 +63,8 @@ public class Colaborador{
                 this.tipo = "Produção";
                 break;
         }
-    }  
+    }
+    public String getTipo() {
+        return tipo;
+    }
 }
