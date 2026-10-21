@@ -1,4 +1,5 @@
 import java.util.Scanner;
+import java.util.List;
 public class Validador {
     //validador de número inteiro positivos, validando entrada vazia
     public static int lerInteiro(Scanner Scan) {
@@ -109,5 +110,25 @@ public class Validador {
             valido = true;
         }
         return texto;
+    }
+
+    //validador de sim e não, retornando valor respectivo em boolean
+    public static boolean lerSimOuNao(Scanner Scan) {
+        List<String> sim = List.of("s", "sim");
+        List<String> nao = List.of("n","nao","n?o");
+
+        while (true) {
+            String entrada = lerTexto(Scan).trim().toLowerCase();
+            System.out.println(entrada);
+
+            if (sim.contains(entrada)) {
+                return true;
+            }
+            if (nao.contains(entrada)) {
+                return false;
+            }
+
+            System.out.print("Digite apenas sim (S) ou nao (N): ");
+        }
     }
 }
