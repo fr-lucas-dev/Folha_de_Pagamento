@@ -93,13 +93,13 @@ public class Validador {
         return valor;
     }
 
-    //validador de enterada vazia
+    //validador de texto, aceitando apenas numeros e validando entradas vazias
     public static String lerTexto(Scanner Scan) {
         boolean valido = false;
         String texto = "";
 
         while (!valido) {
-            String entrada = Scan.nextLine();
+            String entrada = Scan.nextLine().replaceAll("[^a-zA-Z]", "");
 
             if (entrada.trim().isEmpty()) {
                 System.out.print("digite algo no campo: ");
@@ -115,11 +115,10 @@ public class Validador {
     //validador de sim e não, retornando valor respectivo em boolean
     public static boolean lerSimOuNao(Scanner Scan) {
         List<String> sim = List.of("s", "sim");
-        List<String> nao = List.of("n","nao","n?o");
+        List<String> nao = List.of("n","nao","no");
 
         while (true) {
             String entrada = lerTexto(Scan).trim().toLowerCase();
-            System.out.println(entrada);
 
             if (sim.contains(entrada)) {
                 return true;
@@ -128,7 +127,7 @@ public class Validador {
                 return false;
             }
 
-            System.out.print("Digite apenas sim (S) ou nao (N): ");
+            System.out.print("Digite apenas sim (S) ou não (N): ");
         }
     }
 }
