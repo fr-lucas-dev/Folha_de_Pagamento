@@ -64,7 +64,13 @@ public class Principal {
                     }
                     break;
                 case 5:
-
+                    System.out.println();
+                    System.out.println("------------Resumo da Folha------------");
+                    System.out.printf("quantidade total de colaboradores: %d%n", cadastrarColaborador.totalLista());
+                    System.out.printf("soma total da folha de pagamento: %.2f%n", cadastrarColaborador.somaPagamento());
+                    System.out.printf("média salarial dos colaboradores: %.2f%n", cadastrarColaborador.mediaSalarial());
+                    System.out.printf("---------------------------------------");
+                    System.out.println();
                     break;
                 case 0:
                     System.out.println("---------------------------------------");
