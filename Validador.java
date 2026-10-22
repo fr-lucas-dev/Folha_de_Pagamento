@@ -10,7 +10,7 @@ public class Validador {
             String entrada = Scan.nextLine();
 
             if (entrada.trim().isEmpty()) {
-                System.out.print("digite um número no campo: ");
+                System.out.print("Digite um número no campo: ");
                 continue;
             }
 
@@ -20,11 +20,11 @@ public class Validador {
                     valido = true; 
                 }
                 else {
-                    System.out.print("apenas números positivos são validos: ");
+                    System.out.print("Digite apenas números positivos: ");
                 }                         
             }
             catch (NumberFormatException e) {
-                System.out.print("digite apenas números: ");
+                System.out.print("Digite apenas números: ");
             }
         } 
         return valor;        
@@ -39,7 +39,7 @@ public class Validador {
             String entrada = Scan.nextLine();
 
             if (entrada.trim().isEmpty()) {
-                System.out.printf("digite um número de %s a %s no campo: ", inicio, fim);
+                System.out.printf("Digite um número de %s a %s no campo: ", inicio, fim);
                 continue;
             }
 
@@ -50,15 +50,15 @@ public class Validador {
                         valido = true;
                     }
                     else {
-                        System.out.print("apenas números positivos são validos: ");
+                        System.out.print("Digite apenas números positivos: ");
                     }
                 }
                 else {
-                    System.out.printf("digite um número de %s a %s no campo: ", inicio, fim);
+                    System.out.printf("Digite um número de %s a %s no campo: ", inicio, fim);
                 }
             }
             catch (NumberFormatException e) {
-                System.out.printf("digite um número de %s a %s no campo: ", inicio, fim);
+                System.out.printf("Digite um número de %s a %s no campo: ", inicio, fim);
             }
         }
         return valor;
@@ -73,7 +73,7 @@ public class Validador {
             String entrada = Scan.nextLine();
 
             if (entrada.trim().isEmpty()) {
-                System.out.print("digite um número no campo: ");
+                System.out.print("Digite um número no campo: ");
                 continue;
             }
 
@@ -83,26 +83,26 @@ public class Validador {
                     valido = true;
                 }
                 else {
-                    System.out.print("apenas números positivos são validos: ");
+                    System.out.print("Digite apenas números positivos: ");
                 }   
             } 
             catch (NumberFormatException e) {
-                System.out.print("digite apenas números: ");
+                System.out.print("Digite apenas números: ");
             }
         }
         return valor;
     }
 
-    //validador de texto, aceitando apenas numeros e validando entradas vazias
+    //validador de texto, impedidndo números e entradas vazias
     public static String lerTexto(Scanner Scan) {
         boolean valido = false;
         String texto = "";
 
         while (!valido) {
-            String entrada = Scan.nextLine().replaceAll("[^a-zA-Z]", "");
+            String entrada = Scan.nextLine();
 
             if (entrada.trim().isEmpty()) {
-                System.out.print("digite algo no campo: ");
+                System.out.print("Digite algo no campo: ");
                 continue;
             }
 

@@ -18,8 +18,8 @@ public class ColaboradorComissionado extends Colaborador{
     @Override 
     public void exibirDados() {
         super.exibirDados();
-        System.out.printf("valor da comissão: R$ %.2f%n", calcularComissao());
-        System.out.printf("salario final: R$ %.2f%n", calcularSalarioFinal());
+        System.out.printf("Valor da comissão: R$ %.2f%n", calcularComissao());
+        System.out.printf("Salario final: R$ %.2f%n", calcularSalarioFinal());
         System.out.println("---------------------------------------");
     }
 

@@ -14,10 +14,10 @@ public class Colaborador{
     //cadastro global de nome e matricula
     public void exibirTerminal(Scanner terminal) {
         System.out.println();
-        System.out.println("--------cadastro do colaborador--------");
-        System.out.print("cadastre o numero da matricula: ");
+        System.out.println("--------Cadastro do Colaborador--------");
+        System.out.print("Cadastre o numero da matricula: ");
         this.setMatricula(Validador.lerInteiro(terminal));
-        System.out.print("cadastre o nome: ");
+        System.out.print("Cadastre o nome: ");
         this.setNome(Validador.lerTexto(terminal));
     }
 
@@ -26,10 +26,10 @@ public class Colaborador{
         System.out.println();
         System.out.println("---------Dados do Colaborador----------");
         setValorTipo(valorTipo);
-        System.out.println("tipo: " + this.tipo);
-        System.out.println("matricula: " + getMatricula());
-        System.out.println("nome: " + getNome());
-        System.out.printf("salario base: R$ %.2f%n", getSalarioBase());
+        System.out.println("Tipo: " + this.tipo);
+        System.out.println("Matricula: " + getMatricula());
+        System.out.println("Nome: " + getNome());
+        System.out.printf("Salario base: R$ %.2f%n", getSalarioBase());
     }
 
     // getters e setters
@@ -54,7 +54,7 @@ public class Colaborador{
     public void setValorTipo(int valorTipo) {
         switch (valorTipo) {
             case 1:
-                this.tipo = "padrão";
+                this.tipo = "Padrão";
                 break;
             case 2:
                 this.tipo = "Comissionado";

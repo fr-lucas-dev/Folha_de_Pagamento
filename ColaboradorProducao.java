@@ -23,9 +23,9 @@ public class ColaboradorProducao extends Colaborador{
     public void exibirDados() {
         super.exibirDados();
         System.out.printf("peças vendidas: %d unidades %n", getQuantidadePecas());
-                System.out.printf("valor da peça: R$%.2f%n", getValorPorPeca());
-                System.out.printf("produtividade: R$%.2f%n", calcularProdutividade());
-                System.out.printf("salario final: R$%.2f%n", calcularSalarioFinal());
+                System.out.printf("Valor da peça: R$%.2f%n", getValorPorPeca());
+                System.out.printf("Produtividade: R$%.2f%n", calcularProdutividade());
+                System.out.printf("Salario final: R$%.2f%n", calcularSalarioFinal());
                 System.out.println("---------------------------------------");
     }
 
